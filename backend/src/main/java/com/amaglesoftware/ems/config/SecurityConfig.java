@@ -35,7 +35,7 @@ public class SecurityConfig {
     @Bean
      SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         return http
-                .csrf(csrf -> csrf.disable())
+                .csrf(csrf -> csrf.disable())	
                 .cors(cors -> cors.configurationSource(corsConfigurationSource()))
                 .exceptionHandling(exception ->
                         exception.authenticationEntryPoint(jwtAuthenticationEntryPoint))
@@ -45,7 +45,12 @@ public class SecurityConfig {
                 		.requestMatchers(HttpMethod.POST, "/api/employees/auth/signup").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/employees/auth/login").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/employees/auth/get").permitAll()
-                        .requestMatchers(HttpMethod.POST, "/api/employees/addEmployee").permitAll()
+                        .requestMatchers(HttpMethod.POST, "/api/employees/personaldetails").permitAll()
+                        .requestMatchers(HttpMethod.POST, "/api/employees/employeedetails").permitAll()
+                        .requestMatchers(HttpMethod.POST, "/api/employees/educationdetails").permitAll()
+                        .requestMatchers(HttpMethod.POST, "/api/employees/bankdetails").permitAll()
+                        .requestMatchers(HttpMethod.POST, "/api/employees/address").permitAll()
+                        .requestMatchers(HttpMethod.POST, "/api/employees/documents").permitAll()
                         .anyRequest().authenticated()
                 )
                 .sessionManagement(session ->

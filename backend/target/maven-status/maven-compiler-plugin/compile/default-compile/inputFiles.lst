@@ -1,18 +1,47 @@
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\config\JWTConfiguration.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\config\SecurityConfig.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\controller\AuthController.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\controller\EmployeeController.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\dto\EmployeeDto.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\dto\LoginDto.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\EmployeeManagementBackendApplication.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\entity\Employee.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\entity\User.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\repository\EmployeeRepository.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\repository\UserRepository.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\response\LoginResponse.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\service\EmployeeService.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\service\EmployeeServiceImpl.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\service\JwtAuthenticationEntryPoint.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\service\JWTAuthenticationFilter.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\service\JWTService.java
-C:\Users\Supriya\Downloads\backend (2)\backend\src\main\java\com\amaglesoftware\ems\service\UserService.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\config\JWTConfiguration.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\config\SecurityConfig.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\controller\AddressController.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\controller\AuthController.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\controller\BankDetailsController.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\controller\DocumentController.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\controller\EducationDetailsController.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\controller\EmployeeDetailsController.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\controller\OnboardingController.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\controller\PersonalDetailsController.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\dto\EmployeeDto.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\dto\LoginDto.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\dto\OnbordingDto.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\EmployeeManagementBackendApplication.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\entity\Address.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\entity\BankDetails.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\entity\Document.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\entity\EducationDetails.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\entity\EmployeeDetails.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\entity\PersonalDetails.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\entity\User.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\repository\AddressRepository.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\repository\BankDetailsRepository.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\repository\DocumentRepository.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\repository\EducationDetailsRepository.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\repository\EmployeeDetailsRepository.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\repository\PersonalDetailsRepository.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\repository\UserRepository.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\response\LoginResponse.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\AddressService.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\AddressServiceImpl.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\BankDetailsService.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\BankDetailsServiceImpl.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\DocumentService.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\DocumentServiceImpl.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\EducationDetailsService.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\EducationDetailsServiceImpl.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\EmployeeDetailsService.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\EmployeeDetailsServiceImpl.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\JwtAuthenticationEntryPoint.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\JWTAuthenticationFilter.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\JWTService.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\OnbordingService.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\OnbordingServiceImpl.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\PersonalDetailsService.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\PersonalDetailsServiceImpl.java
+C:\Users\Supriya\Downloads\Ems\Ems-Backend\backend\src\main\java\com\amaglesoftware\ems\service\UserService.java
